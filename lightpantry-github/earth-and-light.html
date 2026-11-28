@@ -1063,6 +1063,22 @@
     font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
     color: var(--text-muted);
   }
+  .contact-socials {
+    list-style: none;
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px;
+    margin-top: 22px;
+  }
+  .contact-socials a {
+    font-size: 10px; letter-spacing: 0.28em; text-transform: uppercase;
+    color: var(--olive); text-decoration: none; font-weight: 500;
+    border-bottom: 1px solid rgba(58, 63, 45, 0.28);
+    padding-bottom: 3px;
+    transition: color 0.25s, border-color 0.25s;
+  }
+  .contact-socials a:hover {
+    color: var(--charcoal);
+    border-color: var(--charcoal);
+  }
 
   /* ── FOOTER ── */
   footer {
@@ -1916,6 +1932,10 @@
       <a class="btn-ghost" href="index.html">Visit The Light Pantry</a>
     </div>
     <p class="contact-meta">Lephalale · South Africa · 083 228 5174</p>
+    <ul class="contact-socials">
+      <li><a href="https://www.linkedin.com/in/dirk-uijs-966aa2446" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://www.tiktok.com/@earthlightvisualstudio" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+    </ul>
   </div>
 </section>
 
@@ -1928,6 +1948,8 @@
   <ul class="footer-links">
     <li><a href="#gallery">Portfolio</a></li>
     <li><a href="#contact">Enquire</a></li>
+    <li><a href="https://www.linkedin.com/in/dirk-uijs-966aa2446" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+    <li><a href="https://www.tiktok.com/@earthlightvisualstudio" target="_blank" rel="noopener noreferrer">TikTok</a></li>
     <li><a href="index.html">The Light Pantry</a></li>
   </ul>
 </footer>
